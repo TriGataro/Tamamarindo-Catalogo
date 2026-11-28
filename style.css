@@ -421,19 +421,27 @@ body.cart-open { overflow: hidden; }
 
 @media (max-width: 767.98px) {
 	html { scroll-padding-top: 72px; }
-	.site-container { padding-right: 20px; padding-left: 20px; }
+	.site-container { width: 100%; padding-right: 16px; padding-left: 16px; }
+	.navbar > .site-container { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; column-gap: 6px; }
+	.navbar-brand { min-width: 0; gap: 7px; font-size: 14px; white-space: nowrap; }
+	.brand-mark { width: 38px; height: 36px; }
+	.header-actions { gap: 4px; margin: 0; }
+	.header-actions .icon-button { width: 38px; height: 38px; }
+	.header-actions .search-toggle { display: none; }
+	.navbar-toggler { width: 38px; height: 38px; margin-left: 0; }
 	.hero-section { padding-top: 14px; }
 	.category-section { display: none; }
-	.hero-panel { min-height: 0; grid-template-columns: 1.05fr .95fr; }
-	.hero-copy { padding: 43px 0 37px 8%; }
-	.hero-copy h1 { font-size: clamp(37px, 8vw, 54px); }
+	.hero-panel { min-height: 0; grid-template-columns: minmax(0, 1fr); }
+	.hero-copy { padding: 32px 22px 8px; }
+	.hero-copy h1 { font-size: clamp(37px, 8vw, 48px); }
 	.hero-copy > p { max-width: 275px; font-size: 13px; }
-	.hero-art { grid-column: 1 / -1; padding: 0 20px 31px; }
+	.hero-art { grid-column: 1 / -1; padding: 0 12px 24px; }
 	.hero-carousel, .hero-carousel .carousel-inner, .hero-carousel .carousel-item { min-height: 300px; }
-	.hero-carousel .carousel-item { gap: 8px; padding: 0 36px 18px; }
-	.hero-carousel .carousel-item img { width: min(72%, 300px); height: 300px; flex-basis: 72%; }
-	.hero-art-caption { flex-basis: 120px; font-size: 15px; }
-	.hero-stamp { top: 13%; right: 6%; width: 61px; height: 61px; font-size: 10px; }
+	.hero-carousel .carousel-item { flex-direction: column; gap: 0; padding: 0 36px 30px; }
+	.hero-carousel .carousel-item img { width: min(72%, 220px); height: 220px; flex-basis: auto; object-fit: contain; }
+	.hero-art-caption { flex-basis: auto; align-items: center; font-size: 14px; text-align: center; }
+	.hero-art-name { text-align: center; }
+	.hero-stamp { display: none; }
 	.category-section { padding: 58px 0; }
 	.section-heading h2 { font-size: 29px; }
 	.category-hint { max-width: 150px; font-size: 12px; }
@@ -451,11 +459,14 @@ body.cart-open { overflow: hidden; }
 	.search-field { width: min(65%, 280px); }
 	.sort-field select { font-size: 12px; }
 	.product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
-	.product-image-wrap { aspect-ratio: 1 / 1.02; }
-	.quick-add { min-height: 34px; opacity: 1; transform: none; }
+	.product-image-wrap { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; gap: 8px; aspect-ratio: auto; overflow: visible; background: transparent; }
+	.product-image { grid-column: 1 / -1; width: 100%; height: auto; aspect-ratio: 1 / 1.02; padding: 10px; object-fit: contain; }
+	.favorite-button { position: static; grid-column: 1; grid-row: 2; width: 44px; height: 44px; }
+	.quick-add { position: static; grid-column: 2; grid-row: 2; min-width: 0; width: 100%; min-height: 44px; gap: 3px; padding: 0 2px; font-size: 10px; opacity: 1; transform: none; }
+	.quick-add i { font-size: 13px; }
 	.product-info { padding-top: 10px; }
-	.product-info h3 { min-height: 38px; font-size: 13px; }
-	.product-info > p { min-height: 42px; font-size: 12px; }
+	.product-info h3 { display: -webkit-box; min-height: 2.7em; overflow: hidden; font-size: 13px; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+	.product-info > p { display: none; }
 	.closing-inner { min-height: 120px; }
 	.closing-inner p { font-size: 22px; }
 	.closing-flower { font-size: 23px; }
@@ -480,8 +491,8 @@ body.cart-open { overflow: hidden; }
 	.hero-note { max-width: 170px; font-size: 12px; line-height: 1.5; }
 	.hero-carousel, .hero-carousel .carousel-inner, .hero-carousel .carousel-item { min-height: 260px; }
 	.hero-carousel .carousel-item { gap: 4px; padding: 0 25px 18px; }
-	.hero-carousel .carousel-item img { width: min(72%, 260px); height: 260px; flex-basis: 72%; }
-	.hero-art-caption { flex-basis: 96px; font-size: 12px; }
+	.hero-carousel .carousel-item img { width: min(72%, 220px); height: 220px; flex-basis: auto; }
+	.hero-art-caption { flex-basis: auto; font-size: 12px; }
 	.hero-art-caption > span:nth-child(2) { display: none; }
 	.hero-art-link { min-height: 44px; font-size: 12px; }
 	.hero-stamp { top: 10%; right: 2%; width: 51px; height: 51px; font-size: 8px; }
