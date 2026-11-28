@@ -2,15 +2,19 @@
 <html lang="es">
 	<head>
 		<meta charset="utf-8">
-		<link rel="icon" type="image/png" href="img/Ico/Flor.ico">
+		<link rel="icon" type="image/png" href="img/logo.png">
+		<link rel="apple-touch-icon" href="img/logo.png">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<meta name="theme-color" content="#f7f5ef">
+		<meta name="theme-color" content="#54283a">
 		<meta name="description" content="Encuentra perfumes, maquillaje, skincare y cuidado personal en un solo lugar.">
+		<meta property="og:title" content="Tamtamarindo | Belleza para todos los días">
+		<meta property="og:description" content="Perfumes, maquillaje, skincare y cuidado personal para crear tus rituales diarios.">
+		<meta property="og:type" content="website">
+		<meta property="og:locale" content="es_CL">
 		<title>Tamtamarindo | Belleza para todos los días</title>
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 		<link rel="stylesheet" href="style.css">
 	</head>
@@ -18,24 +22,25 @@
 		<div class="announcement-bar">Un pequeño ritual puede cambiar todo </div>
 
 		<header class="site-header sticky-top">
-			<nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+			<nav class="navbar" aria-label="Navegación principal">
 				<div class="container site-container">
 					<a class="navbar-brand" href="#inicio" aria-label="Tamtamarindo, inicio">
-						<span class="brand-mark"><i class="bi bi-flower1" aria-hidden="true"></i></span>
+						<span class="brand-mark"><img src="img/logo.png" alt=""></span>
 						<span><strong>Tamtamarindo</strong></span>
 					</a>
 
 					<div class="header-actions">
-						<button class="icon-button search-toggle" type="button" aria-label="Ir a buscar productos" title="Buscar productos"><i class="bi bi-search" aria-hidden="true"></i></button>
-						<button class="icon-button cart-trigger" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartPanel" aria-controls="cartPanel" aria-label="Abrir carrito">
-							<i class="bi bi-bag-heart" aria-hidden="true"></i><span class="cart-count" aria-live="polite">0</span>
+						<button class="icon-button search-toggle" type="button" aria-label="Ir a buscar productos" title="Buscar productos"><i class="bi bi-search icon-ui" aria-hidden="true"></i></button>
+						<button class="icon-button share-site" type="button" aria-label="Compartir sitio" title="Compartir sitio"><i class="bi bi-share-fill icon-ui" aria-hidden="true"></i></button>
+						<button class="icon-button cart-trigger" type="button" aria-controls="cartPanel" aria-expanded="false" aria-label="Abrir carrito">
+							<i class="bi bi-bag-fill icon-ui" aria-hidden="true"></i><span class="cart-count" aria-live="polite">0</span>
 						</button>
 					</div>
 
-					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir menú">
-						<span class="navbar-toggler-icon"></span>
+					<button class="navbar-toggler" type="button" aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir menú">
+						<span></span><span></span><span></span>
 					</button>
-					<div class="collapse navbar-collapse" id="mainNavigation">
+					<div class="navbar-collapse" id="mainNavigation">
 						<ul class="navbar-nav mx-auto">
 							<li class="nav-item"><a class="nav-link" href="#catalogo" data-category-link="Perfumería">Perfumería</a></li>
 							<li class="nav-item"><a class="nav-link" href="#catalogo" data-category-link="Maquillaje">Maquillaje</a></li>
@@ -52,21 +57,20 @@
 				<div class="container site-container">
 					<div class="hero-panel">
 						<div class="hero-copy">
-							<span class="eyebrow"><span class="eyebrow-line"></span> Belleza con intención</span>
 							<h1>Tu momento.<br><em>Tu manera</em> de brillar.</h1>
 							<p>Encuentra ese aroma, color y cuidado que se siente como tú.</p>
 							<a class="button-primary" href="#catalogo">Descubrir productos <i class="bi bi-arrow-down-right" aria-hidden="true"></i></a>
-							<div class="hero-note"><i class="bi bi-stars" aria-hidden="true"></i> Favoritos para tus rituales de cada día</div>
+							<div class="hero-note"><i class="bi bi-flower1 icon-ui" aria-hidden="true"></i> Favoritos para tus rituales de cada día</div>
 						</div>
 						<div class="hero-art">
-							<div id="sample" class="carousel slide hero-carousel" data-bs-ride="carousel" data-bs-interval="5000" aria-label="Productos destacados" aria-roledescription="carrusel">
+							<div id="sample" class="hero-carousel" aria-label="Productos destacados" aria-roledescription="carrusel">
 								<div class="carousel-indicators" id="sampleIndicators"></div>
 								<div class="carousel-inner" id="sampleSlides"></div>
-								<button class="carousel-control-prev" type="button" data-bs-target="#sample" data-bs-slide="prev" aria-label="Producto anterior">
-									<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+								<button class="carousel-control-prev" type="button" aria-label="Producto anterior">
+									<i class="bi bi-chevron-left" aria-hidden="true"></i>
 								</button>
-								<button class="carousel-control-next" type="button" data-bs-target="#sample" data-bs-slide="next" aria-label="Producto siguiente">
-									<span class="carousel-control-next-icon" aria-hidden="true"></span>
+								<button class="carousel-control-next" type="button" aria-label="Producto siguiente">
+									<i class="bi bi-chevron-right" aria-hidden="true"></i>
 								</button>
 							</div>
 							<span class="hero-stamp" aria-hidden="true">Un toque<br>de frescura</span>
@@ -79,21 +83,21 @@
 			<section class="category-section" aria-label="Comprar por categoría">
 				<div class="container site-container">
 					<div class="section-heading category-heading">
-						<div><span class="eyebrow">Explora a tu ritmo</span><h2>¿Qué estás buscando?</h2></div>
+						<div><h2>¿Qué estás buscando?</h2></div>
 						<span class="category-hint">Cuatro formas de encontrar tu favorito <i class="bi bi-arrow-down-right" aria-hidden="true"></i></span>
 					</div>
 					<div class="category-grid">
 						<button class="category-tile tile-perfume" type="button" data-category="Perfumería">
-							<span class="tile-index"></span><span class="tile-name">Perfumería</span></span>
+							<span class="tile-index"></span><span class="tile-name">Perfumería</span>
 						</button>
 						<button class="category-tile tile-makeup" type="button" data-category="Maquillaje">
-							<span class="tile-index"></span><span class="tile-name">Maquillaje</span></span>
+							<span class="tile-index"></span><span class="tile-name">Maquillaje</span>
 						</button>
 						<button class="category-tile tile-skin" type="button" data-category="Skincare">
-							<span class="tile-index"></span><span class="tile-name">Skincare</span></span>
+							<span class="tile-index"></span><span class="tile-name">Skincare</span>
 						</button>
 						<button class="category-tile tile-care" type="button" data-category="Cuidado Personal">
-							<span class="tile-index"></span><span class="tile-name">Cuidado personal</span></span>
+							<span class="tile-index"></span><span class="tile-name">Cuidado personal</span>
 						</button>
 					</div>
 				</div>
@@ -102,7 +106,7 @@
 			<section class="catalog-section" id="catalogo">
 				<div class="container site-container">
 					<div class="section-heading catalog-heading">
-						<div><span class="eyebrow">Selección para ti</span><h2>Pequeños grandes favoritos</h2></div>
+						<div><h2>Pequeños grandes favoritos</h2></div>
 						<p>Productos que hacen espacio para sentirte bien, todos los días.</p>
 					</div>
 					<div class="catalog-toolbar">
@@ -140,9 +144,9 @@
 						<a class="footer-brand" href="#inicio"><strong>Tamtamarindo</strong></a>
 						<p class="footer-copy">Belleza pensada para realzar tu rutina con aromas, cuidado y color que te acompañan cada día.</p>
 						<div class="footer-social">
-							<a href="https://www.instagram.com/tamtamarindo/" target="_blank" rel="noreferrer" aria-label="Instagram de Tamtamarindo"><i class="bi bi-instagram" aria-hidden="true"></i></a>
-							<a href="#catalogo" aria-label="Catálogo de productos"><i class="bi bi-bag-heart" aria-hidden="true"></i></a>
-							<a href="https://wa.me/56987028794" target="_blank" rel="noreferrer" aria-label="Contactar por WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+							<a href="https://www.instagram.com/tamtamarindo/" target="_blank" rel="noreferrer" aria-label="Instagram de Tamtamarindo"><i class="bi bi-instagram icon-ui" aria-hidden="true"></i></a>
+							<a href="#catalogo" aria-label="Catálogo de productos"><i class="bi bi-bag-fill icon-ui" aria-hidden="true"></i></a>
+							<a href="https://wa.me/56987028794" target="_blank" rel="noreferrer" aria-label="Contactar por WhatsApp"><i class="bi bi-whatsapp icon-ui" aria-hidden="true"></i></a>
 						</div>
 					</div>
 					<div class="footer-column">
@@ -167,19 +171,42 @@
 				<div class="footer-bottom">
 					<span>© 2026 Tamtamarindo</span>
 					<a href="#catalogo">Volver a la tienda <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
-					<span>Desarrollado por <a href="https://github.com/TriGataro" target="_blank" rel="noreferrer">Trigataro <i class="bi bi-github" aria-hidden="true"></i></a></span>
+					<span>Página hecha por <a href="https://trigataro.github.io/PersonalProyects" target="_blank" rel="noreferrer" aria-label="Abrir proyectos de Trigataro">Trigataro <i class="bi bi-github" aria-hidden="true"></i></a></span>
 				</div>
 			</div>
 		</footer>
 
-		<div class="offcanvas offcanvas-end cart-panel" tabindex="-1" id="cartPanel" aria-labelledby="cartTitle">
-			<div class="offcanvas-header"><div><span class="eyebrow">Tu selección</span><h2 class="offcanvas-title" id="cartTitle">Tu carrito <span class="cart-title-count">(0)</span></h2></div><button type="button" class="icon-button" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"><i class="bi bi-x-lg" aria-hidden="true"></i></button></div>
-			<div class="offcanvas-body"><div class="cart-items" id="cartItems"></div><div class="cart-empty" id="cartEmpty"><i class="bi bi-bag-heart" aria-hidden="true"></i><p>Tu próximo favorito te está esperando.</p><button class="button-secondary" type="button" data-bs-dismiss="offcanvas">Seguir explorando</button></div></div>
+		<div class="cart-backdrop" aria-hidden="true"></div>
+		<aside class="cart-panel" tabindex="-1" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+			<div class="offcanvas-header"><div><h2 class="offcanvas-title" id="cartTitle">Tu carrito <span class="cart-title-count">(0)</span></h2></div><button type="button" class="icon-button cart-close" aria-label="Cerrar carrito"><i class="bi bi-x-lg icon-ui" aria-hidden="true"></i></button></div>
+			<div class="offcanvas-body"><div class="cart-items" id="cartItems"></div><div class="cart-empty" id="cartEmpty"><i class="bi bi-bag icon-ui" aria-hidden="true"></i><p>Tu próximo favorito te está esperando.</p><button class="button-secondary cart-close" type="button">Seguir explorando</button></div></div>
 			<div class="cart-footer" id="cartFooter" hidden><div class="cart-total"><span>Subtotal</span><strong id="cartSubtotal">$0</strong></div><p>El despacho se coordina al confirmar tu pedido.</p><a class="button-primary checkout-button" href="#" id="copyOrder"><i class="bi bi-whatsapp" aria-hidden="true"></i> Enviar por WhatsApp</a></div>
+		</aside>
+		<div class="product-modal-backdrop" aria-hidden="true"></div>
+		<div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle" tabindex="-1">
+			<button class="product-modal-close" type="button" aria-label="Cerrar vista del producto"><i class="bi bi-x-lg icon-ui" aria-hidden="true"></i></button>
+			<div class="product-modal-content">
+				<div class="product-modal-image-wrap"><img id="productModalImage" src="img/Perfumeria/Hombre/Perfumes/kaiak-clasico.jpg" alt=""></div>
+				<div class="product-modal-info">
+					<span class="product-modal-category" id="productModalCategory"></span>
+					<h2 id="productModalTitle"></h2>
+					<p class="product-modal-description" id="productModalDescription"></p>
+					<span class="product-modal-size" id="productModalSize"></span>
+					<div class="product-modal-prices"><strong id="productModalOffer"></strong><del id="productModalPrice"></del></div>
+					<div class="product-modal-actions">
+						<div class="modal-quantity" aria-label="Cantidad del producto">
+							<button type="button" data-modal-quantity="-1" aria-label="Disminuir cantidad"><i class="bi bi-dash-lg icon-ui" aria-hidden="true"></i></button>
+							<span id="productModalQuantity" aria-live="polite">1</span>
+							<button type="button" data-modal-quantity="1" aria-label="Aumentar cantidad"><i class="bi bi-plus-lg icon-ui" aria-hidden="true"></i></button>
+						</div>
+						<button class="button-primary product-modal-add" type="button" id="productModalAdd"><i class="bi bi-bag-plus" aria-hidden="true"></i><span>Agregar al carrito</span></button>
+					</div>
+				</div>
+			</div>
 		</div>
-		<div class="toast-container position-fixed bottom-0 end-0 p-3"><div class="toast order-toast" id="orderToast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body"><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Pedido copiado. Ya puedes compartirlo.</span><button type="button" class="btn-close ms-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button></div></div></div>
+		<div class="toast-container"><div class="order-toast" id="orderToast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body"><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Pedido copiado. Ya puedes compartirlo.</span><button type="button" class="toast-close" aria-label="Cerrar"><i class="bi bi-x-lg" aria-hidden="true"></i></button></div></div></div>
+		<div class="visually-hidden" id="appStatus" role="status" aria-live="polite"></div>
 
-		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 		<script src="data.js"></script>
 		<script src="app.js"></script>
 	</body>
