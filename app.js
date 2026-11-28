@@ -482,19 +482,6 @@
 		}
 	});
 
-	// Interceptar el clic en el botón de pedido para abrir WhatsApp
-	if (orderButton) {
-		orderButton.addEventListener("click", (event) => {
-			event.preventDefault();
-			if (Object.keys(cart).length === 0) return;
-			
-			const items = Object.entries(cart).map(([id, quantity]) => `${quantity} x ${getProductById(id).name}`).join(", ");
-			const text = encodeURIComponent(`Hola, quiero hacer un pedido de los siguientes productos: ${items}`);
-			const waLink = `https://wa.me/56987028794?text=${text}`;
-			window.open(waLink, "_blank", "noopener,noreferrer");
-		});
-	}
-
 	// Controles propios del menú móvil.
 	const menuToggle = document.querySelector(".navbar-toggler");
 	const mainNavigation = document.querySelector("#mainNavigation");
